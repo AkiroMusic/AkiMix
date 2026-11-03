@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-pack="aurora">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AkiMix — Mixing math, computed live</title>
+<meta name="description" content="19 integrated mixing tools covering timing, frequency, sound design, mixing and music theory — every number computed live from your inputs, not looked up.">
+<meta property="og:title" content="AkiMix — Mixing math, computed live">
+<meta property="og:description" content="19 integrated mixing tools covering timing, frequency, sound design, mixing and music theory — every number computed live from your inputs, not looked up.">
+<meta property="og:url" content="https://akiromusic.github.io/AkiMix/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=IBM+Plex+Mono:wght@400;600&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/palette.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="aurora-bg"></div>
+<div class="aurora-sweep"></div>
+<div class="star-field"></div>
+<div class="noise-overlay"></div>
+
+<header class="site-nav material-frosted">
+  <a class="brand" href="#"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>AkiMix</a>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#details">Details</a>
+    <a href="https://github.com/AkiroMusic/AkiMix" class="nav-keep">GitHub ↗</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="hero-card panel-contrast material-film flow-nebula spring-in">
+      <div class="eyebrow"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>Desktop App · Electron + React</div>
+      <h1>Aki<span class="grad-text">Mix</span></h1>
+      <p class="tagline">19 integrated mixing tools covering timing, frequency, sound design, mixing and music theory — every number computed live from your inputs, not looked up.</p>
+      <div class="badge-row"><span class="badge">License <b>MIT</b></span><span class="badge">Platform <b>Windows · macOS · Linux</b></span><span class="badge">Tech <b>Electron 33 · React 18 · TypeScript 5</b></span><span class="badge">Tests <b>819 unit tests passing</b></span></div>
+      <div class="cta-row">
+          <a class="btn btn-ghost" href="https://github.com/AkiroMusic/AkiMix">View on GitHub</a>
+          <a class="btn btn-ghost" href="https://github.com/AkiroMusic/AkiMix">Source code</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="features">
+    <div class="block-head">
+      <div class="eyebrow"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>Features</div>
+      <h2>What it does</h2>
+      <p class="sub">AkiMix is a complete mixing reference workstation for music producers, sound engineers and mixing enthusiasts: 19 tools in one themed desktop app. A fully offline calculation engine — 819 passing unit tests — computes every number on screen live from your inputs, not from static tables. Zero audio required: it gives you the exact values to dial into your own plugins and DAW.</p>
+    </div>
+    <div class="feature-grid">
+          <article class="feature-card material-liquid double-bezel spring-in wide" style="animation-delay:80ms"><div class="f-icon">⏱️</div><h3>BPM tempo hub</h3><p>Manual BPM input (1–999), Tap Tempo by mouse or spacebar and speed multipliers — the timing core driving every time-based tool.</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:140ms"><div class="f-icon">🕐</div><h3>Delay &amp; reverb calculators</h3><p>Full 3-mode delay grid (normal, dotted, triplet) from 1/1 to 1/64 at 0.1 ms precision with 1-click copy; tempo-derived pre-delay and RT60 decay for Room, Hall, Plate and Chamber.</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:200ms"><div class="f-icon">🎚️</div><h3>EQ &amp; mix levels</h3><p>Genre-based EQ targets with per-element guidance, plus dB ranges and priority tags across 6 mix groups and 15+ elements.</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:260ms"><div class="f-icon">📊</div><h3>Loudness standards</h3><p>Mastering targets for 13 platforms and standards — Spotify, Apple Music, YouTube, broadcast TV and more — with a pass/fail LUFS checker and genre-based recommendations.</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:320ms"><div class="f-icon">🎹</div><h3>Frequency &amp; pitch</h3><p>Complete note-to-frequency chart from C0 to B8 (A4 = 440 Hz), reverse lookup by frequency, and pitch-shift to speed-ratio conversion.</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:380ms"><div class="f-icon">🌊</div><h3>Synthesis &amp; modulation</h3><p>Oscillator reference, filter note and resonance conversion, milliseconds-to-samples across 44.1/48/96/192 kHz, LFO rate sync, ADSR validation and BPM-synced sidechain timing.</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:440ms"><div class="f-icon">🎼</div><h3>Music theory in the mix</h3><p>Chord progressions for 11 genres, 12 keys × 7 modes with exact frequencies, song-structure templates for 22 genres with energy maps, and drum patterns for 16 genres.</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:500ms"><div class="f-icon">🌈</div><h3>Themed, bilingual UI</h3><p>7 color themes, live English/中文 switching, settings export and import, and a frameless window with a Material-3-inspired icon sidebar.</p></article>
+    </div>
+  </section>
+
+  
+
+  <section class="block" id="details">
+    <div class="block-head">
+      <div class="eyebrow"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>Details</div>
+      <h2>The 19 tools</h2>
+    </div>
+    <div class="detail-card material-liquid double-bezel"><table class="detail-table"><thead><tr><th>#</th><th>Tool</th><th>What it covers</th></tr></thead><tbody><tr><td>1</td><td>BPM Calculator</td><td>Tempo hub: manual BPM 1–999, Tap Tempo, speed multipliers</td></tr><tr><td>2</td><td>Compressor Release Time</td><td>Release times for 1/4 to 1/64 note divisions with safety indicators</td></tr><tr><td>3</td><td>Reverb Calculator</td><td>Tempo-derived pre-delay for 4 space types and RT60 decay ranges</td></tr><tr><td>4</td><td>Delay Calculator</td><td>3-mode grid (normal / dotted / triplet), 1/1–1/64, 0.1 ms precision, 1-click copy</td></tr><tr><td>5</td><td>Frequency &amp; Pitch</td><td>Note↔Hz chart C0–B8, reverse lookup, pitch-shift↔speed conversion</td></tr><tr><td>6</td><td>Samples Converter</td><td>Milliseconds↔sample counts at 44.1 / 48 / 96 / 192 kHz</td></tr><tr><td>7</td><td>EQ Recommendations</td><td>Genre-based EQ targets and per-element guidance with cross-reference</td></tr><tr><td>8</td><td>Mix Levels</td><td>dB ranges with priority tags for 15+ elements across 6 mix groups</td></tr><tr><td>9</td><td>Loudness Standards</td><td>Targets for 13 platforms with a pass/fail LUFS checker</td></tr><tr><td>10</td><td>Oscillator Reference</td><td>5 waveform types, detune→Hz, unison spread, FM ratios, sub-oscillator</td></tr><tr><td>11</td><td>Filter Calculator</td><td>Cutoff↔note, Q↔resonance with slope info, envelope points</td></tr><tr><td>12</td><td>Modulation Planner</td><td>LFO rate sync, ADSR validation, modulation matrix</td></tr><tr><td>13</td><td>Sidechain</td><td>BPM-synced pump timing, release curves, crossover calculator</td></tr><tr><td>14</td><td>Effects Reference</td><td>9 reverb spaces, delay times, 6 distortion types, feedback staging</td></tr><tr><td>15</td><td>Chords</td><td>Progressions for 11 genres, extended chords, modal interchange</td></tr><tr><td>16</td><td>Scales</td><td>12 keys × 7 modes with degrees, frequencies and diatonic chords</td></tr><tr><td>17</td><td>Song Structure</td><td>Templates for 22 genres with section-by-section energy maps</td></tr><tr><td>18</td><td>Drum Pattern</td><td>Generators for 16 genres with swing and ghost notes</td></tr><tr><td>19</td><td>Settings &amp; App Experience</td><td>7 themes, bilingual UI, settings export/import</td></tr></tbody></table></div>
+  </section>
+
+  <section class="block" id="quick-start">
+    <div class="block-head">
+      <div class="eyebrow"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>Quick Start</div>
+      <h2>Build from source</h2>
+    </div>
+    <div class="qs-grid">
+      <div class="qs-steps material-liquid double-bezel spring-in">
+        <ol><li><b>Install</b> Node.js — no toolchain beyond it is required.</li><li><b>Clone</b> the repository and install dependencies with <code>npm install</code>.</li><li><b>Run</b> <code>npm run dev</code> in development mode, or package installers with <code>npm run build:win</code> / <code>build:mac</code> / <code>build:linux</code>.</li><li><b>Verify</b> with <code>npm test</code> — 819 unit tests across 15 suites.</li></ol>
+      </div>
+      <div class="code-card panel-contrast spring-in" style="animation-delay:80ms">
+        <div class="code-title"><span class="dot"></span>shell</div>
+        <pre>git clone https://github.com/AkiroMusic/AkiMix.git
+cd AkiMix
+npm install
+
+npm run dev        # run in development mode
+npm run build:win  # package for Windows (build:mac / build:linux also available)</pre>
+      </div>
+    </div>
+  </section>
+
+  <div class="block" style="text-align:center"><p class="quote-line">“Zero audio required.”</p></div>
+
+  <div class="hairline"></div>
+
+  <section class="block i18n-cn" id="中文" lang="zh-CN">
+    <div class="block-head">
+      <div class="eyebrow"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>桌面应用 · Electron + React</div>
+      <h2>项目简介</h2>
+      <p class="sub">AkiMix 是为音乐制作人、混音工程师与混音爱好者打造的完整混音参考工作站：19 个工具整合于同一套主题化桌面应用。完全离线的计算引擎（819 个单元测试全部通过）依据你的输入实时计算屏幕上的每一个数字，而非查表得到。无需任何音频环境——它给出精确数值，让你填进自己的插件和 DAW。</p>
+    </div>
+    <div class="feature-grid">
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:80ms"><div class="f-icon">⏱️</div><h3>BPM 节拍中枢</h3><p>手动输入 BPM（1–999）、鼠标或空格键 Tap Tempo 打拍测速、速度倍数缩放——驱动所有基于时间工具的时间核心。</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:140ms"><div class="f-icon">🕐</div><h3>延迟与混响计算器</h3><p>完整三模式延迟网格（常规、附点、三连音），从 1/1 到 1/64，精确到 0.1 ms，一键复制；房间、大厅、板式、腔体四种空间的预延迟与 RT60 衰减均由节拍推算。</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:200ms"><div class="f-icon">🎚️</div><h3>EQ 与混音电平</h3><p>基于曲风的 EQ 目标与分元素指导，覆盖 6 大混音组、15+ 元素的 dB 范围与优先级标记。</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:260ms"><div class="f-icon">📊</div><h3>响度标准</h3><p>13 个平台与标准的母带目标——Spotify、Apple Music、YouTube、广播电视等——配通过/不通过的 LUFS 检测器与基于曲风的响度建议。</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:320ms"><div class="f-icon">🎹</div><h3>频率与音高</h3><p>C0 至 B8 的完整音符-频率对照表（A4 = 440 Hz）、按频率反向查音符，以及音高移调与速度比例的互转。</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:380ms"><div class="f-icon">🌊</div><h3>合成与调制</h3><p>振荡器参考、滤波器音符与谐振换算、44.1/48/96/192 kHz 的毫秒-采样数换算、LFO 速率同步、ADSR 校验与 BPM 同步侧链时序。</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:440ms"><div class="f-icon">🎼</div><h3>混音中的乐理</h3><p>11 种曲风的和弦进行、12 调 × 7 调式的精确频率、22 种曲风带能量图谱的歌曲结构模板，以及 16 种曲风的鼓点模式。</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:500ms"><div class="f-icon">🌈</div><h3>主题化双语界面</h3><p>7 套配色主题，英文/中文实时切换，设置导入导出，以及带 Material 3 风格图标侧边栏的无边框窗口。</p></article>
+    </div>
+    <div class="block-head" style="margin-top:var(--space-8)">
+      <div class="eyebrow"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>明细</div>
+      <h2>19 个工具一览</h2>
+    </div>
+    <div class="detail-card material-liquid double-bezel"><table class="detail-table"><thead><tr><th>#</th><th>工具</th><th>覆盖内容</th></tr></thead><tbody><tr><td>1</td><td>BPM 计算器</td><td>节拍中枢：手动 BPM 1–999、打拍测速、速度倍数</td></tr><tr><td>2</td><td>压缩释放时间</td><td>1/4 至 1/64 音符时值的释放时间，带安全提示</td></tr><tr><td>3</td><td>混响计算器</td><td>4 种空间的节拍预延迟与 RT60 衰减范围</td></tr><tr><td>4</td><td>延迟计算器</td><td>三模式网格（常规 / 附点 / 三连音），1/1–1/64，精确到 0.1 ms，一键复制</td></tr><tr><td>5</td><td>频率与音高</td><td>C0–B8 音符↔频率表、反向查询、变速↔变调换算</td></tr><tr><td>6</td><td>采样数转换器</td><td>44.1 / 48 / 96 / 192 kHz 的毫秒↔采样数换算</td></tr><tr><td>7</td><td>EQ 建议</td><td>基于曲风的 EQ 目标与分元素指导，支持交叉参考</td></tr><tr><td>8</td><td>混音电平</td><td>6 大混音组、15+ 元素的 dB 范围与优先级标记</td></tr><tr><td>9</td><td>响度标准</td><td>13 个平台的目标值，配通过/不通过 LUFS 检测器</td></tr><tr><td>10</td><td>振荡器参考</td><td>5 种波形、失谐→Hz、齐奏声部扩展、FM 比例、次振荡器</td></tr><tr><td>11</td><td>滤波器计算器</td><td>截止频率↔音符、Q↔谐振（含斜率信息）、包络点</td></tr><tr><td>12</td><td>调制规划器</td><td>LFO 速率同步、ADSR 校验、调制矩阵</td></tr><tr><td>13</td><td>侧链压缩</td><td>BPM 同步泵送时序、释放曲线、分频点计算器</td></tr><tr><td>14</td><td>效果器参考</td><td>9 种混响空间、延迟时间、6 种失真类型、反馈分级</td></tr><tr><td>15</td><td>和弦</td><td>11 种曲风的和弦进行、扩展和弦、调式互换</td></tr><tr><td>16</td><td>音阶</td><td>12 调 × 7 调式的级数、频率与自然音和弦</td></tr><tr><td>17</td><td>歌曲结构</td><td>22 种曲风的结构模板，含逐段落能量图谱</td></tr><tr><td>18</td><td>鼓点模式</td><td>16 种曲风的模式生成器，支持摇摆与幽灵音符</td></tr><tr><td>19</td><td>设置与应用体验</td><td>7 套主题、双语界面、设置导入导出</td></tr></tbody></table></div>
+    <div class="qs-grid" style="margin-top:var(--space-8)">
+      <div class="qs-steps material-liquid double-bezel spring-in">
+        <ol><li><b>安装</b> Node.js——除此之外无需任何工具链。</li><li><b>克隆</b>仓库并用 <code>npm install</code> 安装依赖。</li><li><b>运行</b> <code>npm run dev</code> 进入开发模式，或用 <code>npm run build:win</code> / <code>build:mac</code> / <code>build:linux</code> 打包安装程序。</li><li><b>验证</b>——<code>npm test</code> 运行 15 个测试套件共 819 个单元测试。</li></ol>
+      </div>
+      <div class="code-card panel-contrast spring-in" style="animation-delay:80ms">
+        <div class="code-title"><span class="dot"></span>shell</div>
+        <pre>git clone https://github.com/AkiroMusic/AkiMix.git
+cd AkiMix
+npm install
+
+npm run dev        # run in development mode
+npm run build:win  # package for Windows (build:mac / build:linux also available)</pre>
+      </div>
+    </div>
+  </section>
+
+  <div class="block" style="text-align:center"><p class="quote-line">“无需任何音频环境。”</p></div>
+
+  <footer class="site-footer">
+    <div class="footer-row material-liquid">
+      <div>
+        <a class="brand" href="#"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>AkiMix</a>
+        <p class="footer-meta" style="margin-top:var(--space-3);max-width:340px">19 integrated mixing tools covering timing, frequency, sound design, mixing and music theory — every number computed live from your inputs, not looked up.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/AkiroMusic/AkiMix">Source code ↗</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://akiromusic.com/">akiromusic.com ↗</a>
+        <a href="https://github.com/AkiroMusic">GitHub Profile ↗</a>
+        <a href="https://akiromusic.github.io/AkiroMusic/">All project sites ↗</a>
+      </div>
+    </div>
+    <p class="footer-meta">© 2026 Akiro · MIT licensed. Built with the Aurora Glass design system.</p>
+  </footer>
+
+</main>
+</body>
+</html>

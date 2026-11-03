@@ -1,0 +1,19 @@
+/* Per-site palette overrides (extracted from app source) */
+:root {
+  --bg-base: #0E1016;
+  --surface-1: #171A23;
+  --surface-2: #1F2430;
+  --surface-contrast: #0A0C12;
+  --border: #2A3040;
+  --text-primary: #F0EEE7;
+  --text-secondary: #8D93A3;
+  --text-tertiary: #5B606E;
+  --accent: #6C8CFF;
+  --accent-hover: #8A9BFF;
+  --glass-bg: rgba(23, 26, 35, 0.62);
+  --glass-bg-strong: rgba(23, 26, 35, 0.82);
+  --liquid-bg: rgba(23, 26, 35, 0.60);
+  --grad-a: #4860D9;
+  --grad-b: #2CC5E0;
+  --grad-c: #C4A8F5;
+}
