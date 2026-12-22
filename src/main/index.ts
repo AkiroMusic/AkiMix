@@ -145,6 +145,8 @@ app.whenReady().then(async () => {
   /** Update settings. Pass a partial object — only specified keys are changed. */
   ipcMain.handle('settings:set', (_event, patch: Record<string, unknown>): void => {
     for (const [key, value] of Object.entries(patch)) {
+      // The renderer sends a string-keyed patch; SimpleStore validates the key
+      // against its known shape at runtime and rejects unknown keys.
       settingsStore.set(key, value)
     }
   })

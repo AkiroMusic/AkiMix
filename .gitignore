@@ -25,6 +25,9 @@ Thumbs.db
 # Code intelligence index
 .codegraph/
 
+# Agent workflow drafts
+.zcode/
+
 # Internal planning docs (not for public release)
 AkiMix Prompt.md
 

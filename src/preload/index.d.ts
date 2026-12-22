@@ -63,10 +63,6 @@ export interface AkiMixAPI {
   getSystemTheme: () => Promise<'dark' | 'light'>
   /** Subscribe to OS theme changes; returns unsubscribe function */
   onSystemThemeChanged: (callback: (theme: 'dark' | 'light') => void) => () => void
-
-  // ===== Clipboard =====
-  /** Copy text to the system clipboard */
-  copyToClipboard: (text: string) => Promise<void>
 }
 
 /**

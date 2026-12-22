@@ -4,7 +4,7 @@
   "description": "AkiMix - Audio Mixing Assistant",
   "main": "./out/main/index.js",
   "author": "Akiro",
-  "license": "LicenseRef-AkiMix",
+  "license": "MIT",
   "copyright": "Copyright (c) 2026 Akiro",
   "scripts": {
     "dev": "electron-vite dev",

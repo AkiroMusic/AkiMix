@@ -93,9 +93,13 @@ function App(): JSX.Element {
   //   might not exist. The ?. gracefully handles this.
   useEffect(() => {
     window.akiMix?.getSettings().then((s) => {
-      setSettings(s as { language?: string; theme?: string })
-      if (s.language) {
-        i18n.changeLanguage(s.language as string)
+      // Settings arrive as unknown values from disk: only take typed strings.
+      if (typeof s.language === 'string') {
+        setSettings({ language: s.language })
+        i18n.changeLanguage(s.language)
+      }
+      if (typeof s.theme === 'string') {
+        setSettings({ theme: s.theme })
       }
     }).catch(() => {})
   }, [])

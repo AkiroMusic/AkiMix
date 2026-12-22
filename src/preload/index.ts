@@ -133,17 +133,7 @@ const akiMixAPI = {
       callback(theme)
     ipcRenderer.on('theme:systemChanged', handler)
     return () => ipcRenderer.removeListener('theme:systemChanged', handler)
-  },
-
-  // ===========================================================================
-  // CLIPBOARD — Text copy helper
-  // ===========================================================================
-  // Uses the Web API (navigator.clipboard) — available in the renderer,
-  // so no IPC needed. Included here for convenience and consistency.
-
-  /** Copy text to system clipboard */
-  copyToClipboard: (text: string): Promise<void> =>
-    navigator.clipboard.writeText(text)
+  }
 }
 
 /**

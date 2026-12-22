@@ -66,13 +66,12 @@ function TitleBar(): JSX.Element {
 
   return (
     <div
-      className="glass-surface"
+      className="glass-surface app-region-drag"
       style={{
         display: 'flex',
         alignItems: 'center',
         height: '40px',
         borderBottom: '1px solid var(--glass-border)',
-        WebkitAppRegion: 'drag',
         WebkitUserSelect: 'none',
         flexShrink: 0,
         position: 'relative'
@@ -96,14 +95,14 @@ function TitleBar(): JSX.Element {
       </div>
 
       <div
+        className="app-region-no-drag"
         style={{
           position: 'absolute',
           right: 0,
           top: 0,
           height: '100%',
           display: 'flex',
-          alignItems: 'center',
-          WebkitAppRegion: 'no-drag'
+          alignItems: 'center'
         }}
       >
         <LanguageSwitcher />

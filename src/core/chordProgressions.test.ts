@@ -215,7 +215,6 @@ describe('extendedChord', () => {
   })
 
   it('returns empty array for invalid root', () => {
-    // @ts-expect-error — testing runtime behavior with invalid input
     const result = extendedChord('X', 'maj7')
     expect(result).toEqual([])
   })

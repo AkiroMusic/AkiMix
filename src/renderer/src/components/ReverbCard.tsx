@@ -117,7 +117,7 @@ function ReverbCard(): JSX.Element {
                   {range.min}–{range.max} ms
                 </div>
                 <div style={{ fontSize: '12px', fontFamily: 'var(--font-mono)', color: 'var(--accent)', marginTop: 'var(--space-1)' }}>
-                  ≈ {closest.division} = {closest.ms}ms
+                  ≈ 1/{closest.div} = {closest.ms}ms
                 </div>
               </div>
             )

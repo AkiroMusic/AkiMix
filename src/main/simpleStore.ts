@@ -128,11 +128,21 @@ export class SimpleStore<T extends StoredData> {
 
   /**
    * Sets a single value and persists to disk immediately.
-   * @param key — The key to update
-   * @param value — The new value (must match the type signature)
+   * @param key — The key to update. Validated at runtime against the store's
+   *              known keys (the defaults shape); unknown keys are rejected.
+   * @param value — The new value
+   * @returns true if the key was accepted and saved, false if rejected
    */
-  set<K extends keyof T>(key: K, value: T[K]): void {
-    this.data[key] = value
+  set(key: string, value: unknown): boolean {
+    if (!Object.prototype.hasOwnProperty.call(this.options.defaults, key)) {
+      console.warn(`SimpleStore: rejected unknown key "${key}"`)
+      return false
+    }
+    // Key is validated against the store's own defaults shape above; the
+    // generic T only allows read indexing, so write through a string record.
+    const data: Record<string, unknown> = this.data
+    data[key] = value
     this.save()
+    return true
   }
 }
